@@ -1,3 +1,5 @@
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ask-mypdf2003.streamlit.app/)
+
 # 📄 AskMyPDF — Intelligent PDF Q&A with RAG
 
 An AI-powered document assistant that lets you upload any PDF and ask questions about its content — with accurate answers and page number references.
